@@ -1,15 +1,15 @@
 # Healthcare Data Analytics - EDA
 
 ## 📌 Description
-Projet d'Analyse Exploratoire des Données (EDA) appliqué à un jeu de données médicales (*Heart Disease Dataset*).
+Exploratory Data Analysis (EDA) project applied to clinical indicators within a Heart Disease Dataset.
 
-## 🛠️ Outils & Bibliothèques
+## 🛠️ Tools & Libraries
 * Python 3
-* Pandas & NumPy (Manipulation des données)
-* Matplotlib & Seaborn (Visualisation des données)
+* Pandas & NumPy (Data manipulation and preprocessing)
+* Matplotlib & Seaborn (Data visualization)
 
-## 🔍 Principales étapes réalisées
-* Chargement et nettoyage des données.
-* Imputation des données manquantes par la médiane.
-* Analyse de la distribution des variables clés (Âge, Pression artérielle).
-* Visualisation des données cliniques avec histogrammes et courbes de densité (KDE).
+## 🔍 Key Steps Completed
+* Data loading and quality check.
+* Imputation of missing values using the median.
+* Distribution analysis of key clinical variables (Age, Blood Pressure).
+* Data visualization using histograms and Kernel Density Estimation (KDE) plots.
